@@ -1,0 +1,8 @@
+pandas
+openpyxl
+matplotlib
+seaborn
+jupyterlab
+# Pinned: Windows Smart App Control blocked newer releases (December 2026)
+scikit-learn==1.9.1
+rpds-py==0.30.0
