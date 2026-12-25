@@ -43,4 +43,4 @@ python -m jupyterlab
 
 Morang’a et al. (2020). [Machine learning approaches classify clinical malaria outcomes based on haematological parameters](https://doi.org/10.1186/s12916-020-01823-3). BMC Medicine, 18, 375. Additional file 2, Table S2. [Published article and supplements](https://pmc.ncbi.nlm.nih.gov/articles/PMC7702702/). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-I removed sample identifiers and unrelated fields from the published data and standardised the column names. I used AI assistance with coding, testing and editing.
+I removed sample identifiers and unrelated fields from the published data and standardised the column names.
